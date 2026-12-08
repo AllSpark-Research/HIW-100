@@ -119,7 +119,7 @@ Auditing **288** clean-correct / wild-incorrect drops attributes **87.8%** of fa
   <em><strong>Figure 3. Qualitative failure taxonomy on HIW-100.</strong> Representative cases where frontier MLLMs solve the clean digital original but fail on the corresponding student photograph due to (a) fine-grained glyph misreading, (b) rotated/3D spatial relation binding errors, and (c) intrusive handwriting contamination.</em>
 </p>
 
-To test whether failures originate in visual grounding rather than downstream reasoning, we hook post-RoPE query–key attention on `Qwen3.6-35B-A3B` across all decoder layers and compare ROI enrichment against 256 same-size random control boxes:
+To test whether failures originate in visual grounding rather than downstream reasoning, we hook post-RoPE query–key attention on `Qwen3.5-397B-A17B` across selected vision and decoder layers (`V-L23`, `L3`, `L31`, `L59`) and compare ROI enrichment against 256 same-size random control boxes:
 
 <table>
   <tr>
