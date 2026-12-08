@@ -1,0 +1,25 @@
+[build-system]
+requires = ["setuptools>=68.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "hiw100"
+version = "1.0.0"
+description = "Homework in the Wild (HIW-100): Paired Evaluation, Diagnostic Probing, and Perceptual Self-Alignment for MLLMs"
+readme = "README.md"
+license = {text = "Apache-2.0"}
+requires-python = ">=3.10"
+dependencies = [
+    "numpy>=1.24",
+    "pillow>=10.0",
+    "pyarrow>=14.0",
+    "scipy>=1.10",
+]
+
+[project.optional-dependencies]
+hf = ["datasets>=2.18", "huggingface_hub>=0.23"]
+probing = ["torch>=2.1", "transformers>=4.45"]
+ecpsa = ["ms-swift>=3.0"]
+
+[tool.setuptools.packages.find]
+include = ["hiw100*", "probing*", "ecpsa*"]

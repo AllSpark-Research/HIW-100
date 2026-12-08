@@ -1,0 +1,28 @@
+# ECPSA Decoupled Vision-Rate (+VisLR) Configuration (Sec. 5.4, Table 6, Appendix C)
+# Concentrates adaptation in the visual encoder & projector (2e-5) while reducing
+# language-backbone drift (5e-6) to mitigate upright geometry prior relaxation.
+# Launch with ms-swift:
+#   NPROC_PER_NODE=8 swift sft --config ecpsa/train_configs/ecpsa_vislr.yaml
+
+model: Qwen/Qwen3.6-35B-A3B
+train_type: full
+torch_dtype: bfloat16
+dataset:
+  - ./ecpsa_data/ecpsa_train.jsonl
+num_train_epochs: 1
+per_device_train_batch_size: 1
+gradient_accumulation_steps: 8   # Global batch size = 64 on 8 GPUs
+learning_rate: 5.0e-6            # LLM backbone LR
+vit_lr: 2.0e-5                   # Vision encoder LR
+aligner_lr: 2.0e-5               # Vision-language merger LR
+lr_scheduler_type: cosine
+warmup_ratio: 0.05
+max_length: 8192
+freeze_vit: false
+freeze_aligner: false
+freeze_llm: false
+gradient_checkpointing: true
+deepspeed: zero3
+logging_steps: 1
+save_strategy: epoch
+output_dir: ./outputs/ecpsa_vislr

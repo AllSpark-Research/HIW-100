@@ -1,0 +1,7 @@
+numpy>=1.24
+pillow>=10.0
+pyarrow>=14.0
+scipy>=1.10
+# Optional: for direct Hugging Face Hub streaming / upload
+datasets>=2.18
+huggingface_hub>=0.23

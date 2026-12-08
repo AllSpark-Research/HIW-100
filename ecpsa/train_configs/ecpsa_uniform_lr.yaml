@@ -1,0 +1,26 @@
+# ECPSA Uniform Learning Rate Configuration (Sec. 5.4, Table 6, Appendix C)
+# Base model: Qwen/Qwen3.6-35B-A3B (or compatible open-weight MLLM)
+# Data: 5,000 paired views (2,500 clean + 2,500 synthetically degraded) from public CMM-Math
+# Launch with ms-swift:
+#   NPROC_PER_NODE=8 swift sft --config ecpsa/train_configs/ecpsa_uniform_lr.yaml
+
+model: Qwen/Qwen3.6-35B-A3B
+train_type: full
+torch_dtype: bfloat16
+dataset:
+  - ./ecpsa_data/ecpsa_train.jsonl
+num_train_epochs: 1
+per_device_train_batch_size: 1
+gradient_accumulation_steps: 8   # Global batch size = 64 on 8 GPUs
+learning_rate: 1.0e-5
+lr_scheduler_type: cosine
+warmup_ratio: 0.05
+max_length: 8192
+freeze_vit: false
+freeze_aligner: false
+freeze_llm: false
+gradient_checkpointing: true
+deepspeed: zero3
+logging_steps: 1
+save_strategy: epoch
+output_dir: ./outputs/ecpsa_uniform_lr
