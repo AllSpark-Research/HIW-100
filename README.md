@@ -1,15 +1,7 @@
-<div align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="./figures/allspark-lockup-dark.svg">
-    <img src="./figures/allspark-lockup.svg" width="210" alt="AllSpark Research"/>
-  </picture>
-</div>
 
----
 
 <div align="center">
-  <h1>HIW-100: Homework in the Wild</h1>
-  <p><strong>Revealing the Perception–Reasoning Imbalance in Multimodal Foundation Models</strong></p>
+  <h1>Homework in the Wild: Revealing the Perception–Reasoning Imbalance in Multimodal Foundation Models</h1>
   <p>AllSpark Research · Pevek Multimodal Foundation Team</p>
   <p>
     <a href="https://huggingface.co/datasets/AllSpark-Research/HIW-100"><img src="https://img.shields.io/badge/🤗_Hugging_Face-HIW--100-FFD21E?style=for-the-badge" alt="Hugging Face Dataset"/></a>
@@ -297,11 +289,11 @@ python scripts/verify_release.py --dataset /path/to/hiw100-hf
 If you find **HIW-100**, the **Own-Side Gold** protocol, or **ECPSA** helpful in your research, please cite:
 
 ```bibtex
-@article{hiw100_2026,
-  title   = {Homework in the Wild: Revealing the Perception--Reasoning Imbalance in Multimodal Foundation Models},
-  author  = {AllSpark Research and Pevek Multimodal Foundation Team},
-  journal = {arXiv preprint},
-  year    = {2026}
+@article{gao2026homework,
+  title={Homework in the Wild: Revealing the Perception-Reasoning Imbalance in Multimodal Foundation Models},
+  author={Gao, Fan and Liu, Yahui and Zhang, Zhaoxing and Qi, Jiyang and Yang, Jiahui and Zhao, Dongjia and Shi, Chunsheng and Yuan, Chao and Chen, Cheng and Chuan, Mu},
+  journal={arXiv preprint arXiv:2612.13392},
+  year={2026}
 }
 ```
 
