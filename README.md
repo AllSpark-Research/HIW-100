@@ -6,7 +6,7 @@
   <p>
     <a href="https://huggingface.co/datasets/AllSpark-Research/HIW-100"><img src="https://img.shields.io/badge/🤗_Hugging_Face-HIW--100-FFD21E?style=for-the-badge" alt="Hugging Face Dataset"/></a>
     <a href="https://github.com/AllSpark-Research/HIW-100"><img src="https://img.shields.io/badge/GitHub-Repository-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub Repository"/></a>
-    <a href="#citation"><img src="https://img.shields.io/badge/Paper-arXiv_Forthcoming-B31B1B?style=for-the-badge&logo=arxiv&logoColor=white" alt="Paper"/></a>
+    <a href="https://arxiv.org/abs/2612.13392"><img src="https://img.shields.io/badge/arXiv-2612.13392-B31B1B?style=for-the-badge&logo=arxiv&logoColor=white" alt="arXiv 2612.13392"/></a>
     <a href="./LICENSE"><img src="https://img.shields.io/badge/Code-Apache_2.0-2563EB?style=for-the-badge" alt="Code License"/></a>
     <a href="https://huggingface.co/datasets/AllSpark-Research/HIW-100"><img src="https://img.shields.io/badge/Data-CC_BY--NC_4.0-475569?style=for-the-badge" alt="Data License"/></a>
   </p>
